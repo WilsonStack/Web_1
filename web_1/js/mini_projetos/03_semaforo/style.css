@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+button {
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+#semaforo {
+    width: 100px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: #222;
+    border-radius: 12px;
+}
+
+/* border-radius 50% transforma o quadrado em círculo */
+.luz {
+    width: 80px;
+    height: 80px;
+    margin: 10px auto;
+    border-radius: 50%;
+    background-color: #555;
+}
+
+#mensagem {
+    font-size: 28px;
+    font-weight: bold;
+}

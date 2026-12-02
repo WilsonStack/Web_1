@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Galeria de imagens</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Galeria de paisagens</h1>
+
+    <button onclick="anterior()">Anterior</button>
+    <button onclick="proxima()">Próxima</button>
+    <button onclick="diminuir()">Diminuir</button>
+    <button onclick="aumentar()">Aumentar</button>
+    <button onclick="restaurar()">Restaurar</button>
+
+    <p id="indicador">Imagem 1 de 3</p>
+
+    <img id="foto" src="img/montanha.svg" alt="Montanha" width="400">
+
+    <p id="legenda">Paisagem 1: Montanha</p>
+</body>
+</html>

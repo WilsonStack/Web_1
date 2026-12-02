@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+button {
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+/* A largura NÃO fica aqui: o JavaScript muda o atributo width da imagem */
+#foto {
+    height: auto;
+    border: 4px solid white;
+    border-radius: 8px;
+}
+
+#legenda {
+    font-size: 18px;
+    font-weight: bold;
+}

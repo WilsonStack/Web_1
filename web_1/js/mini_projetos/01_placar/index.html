@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Placar eletrônico</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Placar eletrônico</h1>
+
+    <div class="equipe">
+        <h2>Equipe A: <span id="pontosA">0</span></h2>
+        <button onclick="retirarA()">-1</button>
+        <button onclick="adicionarA()">+1</button>
+    </div>
+
+    <div class="equipe">
+        <h2>Equipe B: <span id="pontosB">0</span></h2>
+        <button onclick="retirarB()">-1</button>
+        <button onclick="adicionarB()">+1</button>
+    </div>
+
+    <p id="mensagem">O jogo está empatado.</p>
+
+    <button onclick="zerar()">Zerar placar</button>
+</body>
+</html>

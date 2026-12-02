@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Semáforo eletrônico</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Semáforo eletrônico</h1>
+
+    <button onclick="vermelho()">Vermelho</button>
+    <button onclick="amarelo()">Amarelo</button>
+    <button onclick="verde()">Verde</button>
+    <button onclick="proximo()">Próximo estado</button>
+    <button onclick="apagar()">Apagar</button>
+
+    <div id="semaforo">
+        <div class="luz"></div>
+        <div class="luz"></div>
+        <div class="luz"></div>
+    </div>
+
+    <p id="mensagem">PARE</p>
+</body>
+</html>

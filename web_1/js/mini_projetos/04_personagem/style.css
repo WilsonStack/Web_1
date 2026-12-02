@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f2f2f2;
+}
+
+button {
+    padding: 8px 14px;
+    cursor: pointer;
+}
+
+#cenario {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    margin: 20px auto;
+    background-color: white;
+    border: 2px solid #333;
+}
+
+#personagem {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    background-color: blue;
+}
