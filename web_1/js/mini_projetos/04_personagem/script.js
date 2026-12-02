@@ -1,10 +1,9 @@
-// Posição do personagem (começa no canto superior esquerdo)
 let x = 0;
 let y = 0;
 
 const PASSO = 10;
-const LIMITE_X = 280; // 300 do cenário - 20 do personagem
-const LIMITE_Y = 180; // 200 do cenário - 20 do personagem
+const LIMITE_X = 280;
+const LIMITE_Y = 180;
 
 const personagem = document.getElementById("personagem");
 
@@ -13,7 +12,6 @@ function atualizar() {
     personagem.style.top = y + "px";
 }
 
-// Os if impedem de sair do cenário (desafio extra)
 function cima() {
     if (y - PASSO >= 0) {
         y = y - PASSO;

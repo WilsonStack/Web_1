@@ -1,4 +1,3 @@
-// Pontuação das equipes (começa em zero)
 let pontosA = 0;
 let pontosB = 0;
 
@@ -8,7 +7,6 @@ function adicionarA() {
 }
 
 function retirarA() {
-    // A pontuação nunca pode ser negativa
     if (pontosA > 0) {
         pontosA = pontosA - 1;
     }
@@ -33,7 +31,6 @@ function zerar() {
     atualizar();
 }
 
-// Mostra os pontos e a mensagem na tela
 function atualizar() {
     const placarA = document.getElementById("pontosA");
     const placarB = document.getElementById("pontosB");
@@ -44,7 +41,7 @@ function atualizar() {
 
     if (pontosA > pontosB) {
         mensagem.textContent = "Equipe A está vencendo.";
-        placarA.style.color = "green"; // desafio extra
+        placarA.style.color = "green";
         placarB.style.color = "black";
     } else if (pontosB > pontosA) {
         mensagem.textContent = "Equipe B está vencendo.";

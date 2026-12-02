@@ -1,4 +1,3 @@
-// As três luzes, selecionadas pela classe em comum
 const luzes = document.getElementsByClassName("luz");
 const mensagem = document.getElementById("mensagem");
 const APAGADA = "#555";
@@ -6,9 +5,9 @@ const APAGADA = "#555";
 let estado = "vermelho";
 
 function apagarLuzes() {
-    luzes[0].style.backgroundColor = APAGADA; // vermelho
-    luzes[1].style.backgroundColor = APAGADA; // amarelo
-    luzes[2].style.backgroundColor = APAGADA; // verde
+    luzes[0].style.backgroundColor = APAGADA;
+    luzes[1].style.backgroundColor = APAGADA;
+    luzes[2].style.backgroundColor = APAGADA;
 }
 
 function vermelho() {
@@ -32,7 +31,6 @@ function verde() {
     estado = "verde";
 }
 
-// Sequência: vermelho -> verde -> amarelo -> vermelho
 function proximo() {
     if (estado === "vermelho") {
         verde();
@@ -43,12 +41,10 @@ function proximo() {
     }
 }
 
-// Desafio extra: apagar todas as luzes
 function apagar() {
     apagarLuzes();
     mensagem.textContent = "DESLIGADO";
     estado = "apagado";
 }
 
-// O semáforo começa no vermelho
 vermelho();
