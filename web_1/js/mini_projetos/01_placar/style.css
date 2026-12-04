@@ -1,26 +1,127 @@
+* {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Bahnschrift, "DIN Alternate", "Arial Narrow", sans-serif;
     text-align: center;
-    background-color: #f2f2f2;
+    color: white;
+    background-color: #101820;
+}
+
+h1 {
+    margin: 0;
+    padding: 18px;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.placar {
+    display: flex;
+    flex: 1;
 }
 
 .equipe {
-    display: inline-block;
-    width: 220px;
-    margin: 10px;
-    padding: 15px;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 32px 16px;
+}
+
+.bmw {
+    color: #1c2c6b;
     background-color: white;
-    border: 1px solid #ccc;
-    border-radius: 8px;
+    border-top: 14px solid;
+    border-image: linear-gradient(90deg, #0066b1 33%, #1c2c6b 33% 66%, #e22718 66%) 1;
+}
+
+.mercedes {
+    color: #e8eaed;
+    background: linear-gradient(160deg, #3a3f44, #000000 60%);
+    border-top: 14px solid #00d2be;
+}
+
+h2 {
+    margin: 0;
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.pontos {
+    font-size: clamp(110px, 20vw, 220px);
+    font-weight: 700;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}
+
+.botoes {
+    display: flex;
+    gap: 12px;
 }
 
 button {
-    padding: 8px 18px;
-    font-size: 16px;
+    min-width: 90px;
+    padding: 12px 24px;
+    font-family: inherit;
+    font-size: 20px;
+    border: 2px solid;
+    border-radius: 6px;
     cursor: pointer;
 }
 
+button:focus-visible {
+    outline: 3px solid #ffb400;
+    outline-offset: 3px;
+}
+
+.bmw button {
+    color: white;
+    background-color: #0066b1;
+    border-color: #0066b1;
+}
+
+.bmw button:hover {
+    background-color: #1c2c6b;
+}
+
+.mercedes button {
+    color: black;
+    background-color: #c8ccce;
+    border-color: #c8ccce;
+}
+
+.mercedes button:hover {
+    background-color: #00d2be;
+}
+
+footer {
+    padding: 18px;
+}
+
 #mensagem {
-    font-size: 20px;
-    font-weight: bold;
+    margin: 0 0 14px;
+    font-size: 26px;
+}
+
+footer button {
+    color: white;
+    background-color: transparent;
+}
+
+footer button:hover {
+    background-color: #e22718;
+    border-color: #e22718;
+}
+
+@media (max-width: 600px) {
+    .placar {
+        flex-direction: column;
+    }
 }

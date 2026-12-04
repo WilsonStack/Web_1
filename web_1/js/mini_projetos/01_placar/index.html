@@ -2,27 +2,39 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <title>Placar eletrônico</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BMW x Mercedes - Placar eletrônico</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
     <h1>Placar eletrônico</h1>
 
-    <div class="equipe">
-        <h2>Equipe A: <span id="pontosA">0</span></h2>
-        <button onclick="retirarA()">-1</button>
-        <button onclick="adicionarA()">+1</button>
-    </div>
+    <main class="placar">
+        <section class="equipe bmw">
+            <img src="img/bmw.svg" alt="Logo da BMW" width="130" height="130">
+            <h2>BMW</h2>
+            <span class="pontos" id="pontosA">0</span>
+            <div class="botoes">
+                <button onclick="retirarA()" aria-label="Tirar ponto da BMW">-1</button>
+                <button onclick="adicionarA()" aria-label="Dar ponto para a BMW">+1</button>
+            </div>
+        </section>
 
-    <div class="equipe">
-        <h2>Equipe B: <span id="pontosB">0</span></h2>
-        <button onclick="retirarB()">-1</button>
-        <button onclick="adicionarB()">+1</button>
-    </div>
+        <section class="equipe mercedes">
+            <img src="img/mercedes.svg" alt="Logo da Mercedes" width="130" height="130">
+            <h2>Mercedes</h2>
+            <span class="pontos" id="pontosB">0</span>
+            <div class="botoes">
+                <button onclick="retirarB()" aria-label="Tirar ponto da Mercedes">-1</button>
+                <button onclick="adicionarB()" aria-label="Dar ponto para a Mercedes">+1</button>
+            </div>
+        </section>
+    </main>
 
-    <p id="mensagem">O jogo está empatado.</p>
-
-    <button onclick="zerar()">Zerar placar</button>
+    <footer>
+        <p id="mensagem">O jogo está empatado.</p>
+        <button onclick="zerar()">Zerar placar</button>
+    </footer>
 </body>
 </html>

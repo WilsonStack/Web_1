@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+    <circle cx="100" cy="100" r="98" fill="#c8ccce"/>
+    <circle cx="100" cy="100" r="94" fill="#000000"/>
+    <circle cx="100" cy="100" r="64" fill="#ffffff" stroke="#c8ccce" stroke-width="3"/>
+    <path d="M100 100 L38 100 A62 62 0 0 1 100 38 Z" fill="#0066b1"/>
+    <path d="M100 100 L162 100 A62 62 0 0 1 100 162 Z" fill="#0066b1"/>
+    <g fill="#ffffff" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle">
+        <text transform="rotate(-45 100 100)" x="100" y="31">B</text>
+        <text x="100" y="31">M</text>
+        <text transform="rotate(45 100 100)" x="100" y="31">W</text>
+    </g>
+</svg>

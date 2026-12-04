@@ -1,5 +1,5 @@
-const imagens = ["img/montanha.svg", "img/praia.svg", "img/floresta.svg"];
-const legendas = ["Montanha", "Praia", "Floresta"];
+const imagens = ["img/bmw1.jpg", "img/bmw2.jpg", "img/bmw3.jpg"];
+const legendas = ["BMW M4 preto", "BMW M4 na estrada", "BMW com luzes vermelhas"];
 
 const LARGURA_INICIAL = 400;
 const LARGURA_MINIMA = 200;
@@ -14,7 +14,7 @@ const indicador = document.querySelector("#indicador");
 function mostrar() {
     foto.setAttribute("src", imagens[indice]);
     foto.setAttribute("alt", legendas[indice]);
-    legenda.textContent = "Paisagem " + (indice + 1) + ": " + legendas[indice];
+    legenda.textContent = "Foto " + (indice + 1) + ": " + legendas[indice];
     indicador.textContent = "Imagem " + (indice + 1) + " de " + imagens.length;
 }
 

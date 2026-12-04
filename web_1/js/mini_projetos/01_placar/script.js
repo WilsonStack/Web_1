@@ -40,16 +40,16 @@ function atualizar() {
     placarB.textContent = pontosB;
 
     if (pontosA > pontosB) {
-        mensagem.textContent = "Equipe A está vencendo.";
-        placarA.style.color = "green";
-        placarB.style.color = "black";
+        mensagem.textContent = "BMW está vencendo.";
+        placarA.style.color = "#e22718";
+        placarB.style.color = "";
     } else if (pontosB > pontosA) {
-        mensagem.textContent = "Equipe B está vencendo.";
-        placarA.style.color = "black";
-        placarB.style.color = "green";
+        mensagem.textContent = "Mercedes está vencendo.";
+        placarA.style.color = "";
+        placarB.style.color = "#00d2be";
     } else {
         mensagem.textContent = "O jogo está empatado.";
-        placarA.style.color = "black";
-        placarB.style.color = "black";
+        placarA.style.color = "";
+        placarB.style.color = "";
     }
 }
